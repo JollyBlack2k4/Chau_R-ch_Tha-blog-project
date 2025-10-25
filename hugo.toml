@@ -83,13 +83,13 @@ title = "Chau Rích Tha"
   [[menu.main]]
   identifier = "facebook"
   pre = "<span data-feather='facebook'></span>"
-  url = "ĐƯỜNG_LINK_FACEBOOK_CỦA_BẠN" # Thay bằng URL Facebook cá nhân/fanpage của bạn
+  url = "https://www.facebook.com/rich.thanehe"
   weight = 6
 
   [[menu.main]]
   identifier = "gmail"
   pre = "<span data-feather='mail'></span>"
-  url = "mailto:ĐỊA_CHỈ_EMAIL_CỦA_BẠN" # Thay bằng địa chỉ Gmail của bạn
+  url = "mailto:chaurichtha2004@gmail.com" # 
   weight = 7
 
 
